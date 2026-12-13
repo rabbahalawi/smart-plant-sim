@@ -1,0 +1,27 @@
+#pragma once
+/* NEVER commit real values. Keep "YOUR_" placeholders in config.example. */
+
+/* Wi-Fi: must be a 2.4 GHz network */
+#define WIFI_SSID                  "YOUR_WIFI_NAME"
+#define WIFI_PASSWORD              "YOUR_WIFI_PASSWORD"
+
+/* Gmail SMTP: use a 16-character App Password (no spaces), NOT your normal password */
+#define SMTP_USER                  "YOUR_GMAIL_ADDRESS@gmail.com"
+#define SMTP_APP_PASSWORD          "YOUR_16_CHAR_APP_PASSWORD"
+#define ALERT_EMAIL_TO             "YOUR_RECIPIENT@gmail.com"
+
+/* Telegram bot (from @BotFather) and your chat id */
+#define TELEGRAM_BOT_TOKEN         "YOUR_TELEGRAM_BOT_TOKEN"
+#define TELEGRAM_CHAT_ID           "YOUR_TELEGRAM_CHAT_ID"
+
+/* WhatsApp Cloud API. Copy the API version shown in Meta's current docs. */
+#define WHATSAPP_API_VERSION       "v23.0"
+#define WHATSAPP_PHONE_NUMBER_ID   "YOUR_WHATSAPP_PHONE_NUMBER_ID"
+#define WHATSAPP_ACCESS_TOKEN      "YOUR_WHATSAPP_ACCESS_TOKEN"
+#define WHATSAPP_RECIPIENT         "YOUR_RECIPIENT_NUMBER_DIGITS_ONLY"   /* e.g. 639171234567 */
+
+/* X API (OAuth 1.0a user context) */
+#define X_API_KEY                  "YOUR_X_API_KEY"
+#define X_API_SECRET               "YOUR_X_API_SECRET"
+#define X_ACCESS_TOKEN             "YOUR_X_ACCESS_TOKEN"
+#define X_ACCESS_TOKEN_SECRET      "YOUR_X_ACCESS_TOKEN_SECRET"
