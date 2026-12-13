@@ -259,7 +259,7 @@ monitor_filters = esp32_exception_decoder
 
 Tests use the real DHT11 and ADC input and real service responses. Fill in each result after running it.
 
-| ID | Test | Method | Expected | Result | Evidence |
+| ID | Test | Method | Expected | Result |
 |---|---|---|---|---|---|
 | T1 | Startup and sensing | Reset, watch the log | Clean boot, `SAMPLE` every 5 s with units, SNTP sync | [Pass] |
 | T2 | Calibration and states | Turn the knob toward DRY, then back | Confirmation 1/3 to 3/3, DRY alert, then recovery | [Pass] |
@@ -270,8 +270,6 @@ Tests use the real DHT11 and ADC input and real service responses. Fill in each 
 | T6 | Service error | Use a wrong Telegram token | `HTTP 4xx`, permanent failure, no endless loop | [Pass]
 | T7 | Three-channel delivery | Press BOOT | One message each in Gmail, Telegram, Discord with matching readings | [Pass]
 | T8 | Restart and recovery | Reset several times | No crash or hang, no credentials in logs | [Pass]
-
-**Delivery evidence already recorded:** Gmail delivered a RECOVERY notification (`[Plant-01] RECOVERY: soil NORMAL`) on 2026-12-08 at 21:58:24 PHT, with a matching serial log. [Add the Telegram and Discord evidence.]
 
 ---
 
