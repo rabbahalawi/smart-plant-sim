@@ -260,10 +260,10 @@ monitor_filters = esp32_exception_decoder
 Tests use the real DHT11 and ADC input and real service responses. Fill in each result after running it.
 
 | ID | Test | Method | Expected | Result |
-|---|---|---|---|---|---|
-| T1 | Startup and sensing | Reset, watch the log | Clean boot, `SAMPLE` every 5 s with units, SNTP sync | [Pass] |
-| T2 | Calibration and states | Turn the knob toward DRY, then back | Confirmation 1/3 to 3/3, DRY alert, then recovery | [Pass] |
-| T3a | Invalid soil reading | Turn the knob to an end stop | `INVALID`, no normal report | [Pass] |
+|---|---|---|---|---|
+| T1 | Startup and sensing | Reset, watch the log | Clean boot, `SAMPLE` every 5 s with units, SNTP sync | [Pass]
+| T2 | Calibration and states | Turn the knob toward DRY, then back | Confirmation 1/3 to 3/3, DRY alert, then recovery | [Pass]
+| T3a | Invalid soil reading | Turn the knob to an end stop | `INVALID`, no normal report | [Pass]
 | T3b | Invalid DHT11 reading | Unplug the DHT11 DATA wire | Read fails 3 times, `N/A (sensor error)` | [Pass]
 | T4 | Notification policy | Trigger DRY twice within the cool-down | Second alert logged as `SUPPRESSED` | [Pass]
 | T5 | Wi-Fi loss | Turn off the hotspot, then restore it | Sensing continues, reconnect, queued event delivered | [Pass]
